@@ -6,11 +6,11 @@ Welcome to the smartblinds wiki!
 * The mechanical system shall support manual operation, in case of power outage
 * The control system shall maintain position until the first commanded position, then shall auto-home if needed
 * The control system shall accept commands from IFTTT posted to AWS IoT
- * Open
- * Close
- * Set percentage
+  * Open
+  * Close
+  * Set percentage
 * The control system shall post events from AWS IoT to IFTTT after manual or automatic adjust
- * Position
+  * Position
 
 # Raspberry Pi Zero Wireless Headless Setup
 
