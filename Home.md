@@ -15,8 +15,8 @@ Welcome to the smartblinds wiki!
 # Raspberry Pi Zero Wireless Headless Setup
 
 1. Download
- * Raspbian Jessie Lite operating system image (link)
- * Etcher for Windows (link)
+  * Raspbian Jessie Lite operating system image (link)
+  * Etcher for Windows (link)
 
 2. Unzip everything. Run Etcher. Insert the SD card to your laptop. Select the file and write to the card.
 
