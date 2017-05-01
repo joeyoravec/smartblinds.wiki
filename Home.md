@@ -1,0 +1,31 @@
+Welcome to the smartblinds wiki!
+
+# Product Requirements
+
+* The control system shall support local operation (ex: physical button), in case of internet outage
+* The mechanical system shall support manual operation, in case of power outage
+* The control system shall maintain position until the first commanded position, then shall auto-home if needed
+* The control system shall accept commands from IFTTT posted to AWS IoT
+ * Open
+ * Close
+ * Set percentage
+* The control system shall post events from AWS IoT to IFTTT after manual or automatic adjust
+ * Position
+
+# Raspberry Pi Zero Wireless Headless Setup
+
+1. Download
+ * Raspbian Jessie Lite operating system image (link)
+ * Etcher for Windows (link)
+
+2. Unzip everything. Run Etcher. Insert the SD card to your laptop. Select the file and write to the card.
+
+3. ssh is disabled by default. To enable it, eject and reinsert the card. Your computer will see a small FAT boot partition. Create a file named "ssh" with no extension in the root of that folder.
+
+4. wifi can be configured. Raspbian will copy wpa_supplicant.conf from the boot partition, so create a file that looks like
+    
+    	network={
+	ssid="_insert_ssid_"
+	psk="_insert_password_"
+	key_mgmt=WPA-PSK
+	}
