@@ -17,13 +17,9 @@ Welcome to the smartblinds wiki!
 1. Download
   * Raspbian Jessie Lite operating system image (link)
   * Etcher for Windows (link)
-
 2. Unzip everything. Run Etcher. Insert the SD card to your laptop. Select the file and write to the card.
-
 3. ssh is disabled by default. To enable it, eject and reinsert the card. Your computer will see a small FAT boot partition. Create a file named "ssh" with no extension in the root of that folder.
-
-4. wifi can be configured. Raspbian will copy wpa_supplicant.conf from the boot partition, so create a file that looks like
-    
+4. wifi can be configured. Raspbian will copy wpa_supplicant.conf from the boot partition, so create a file that looks like    
     	network={
 	ssid="_insert_ssid_"
 	psk="_insert_password_"
