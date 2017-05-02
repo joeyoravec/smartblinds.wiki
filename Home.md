@@ -27,3 +27,8 @@ Welcome to the smartblinds wiki!
    key_mgmt=WPA-PSK
    }
    ```
+
+# References
+
+* [Amazon Web Services IoT](http://docs.aws.amazon.com/iot/latest/developerguide/iot-sdk-setup.html)
+* [IFTTT Maker Channel](https://ifttt.com/maker_webhooks)
