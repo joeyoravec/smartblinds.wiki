@@ -27,6 +27,13 @@ Welcome to the smartblinds wiki!
    key_mgmt=WPA-PSK
    }
    ```
+5. Install software
+   ```
+   sudo apt-get install git
+   sudo apt-get install python
+   sudo apt-get install python-pip
+   pip install --user AWSIoTPythonSDK
+   ```
 
 # References
 
