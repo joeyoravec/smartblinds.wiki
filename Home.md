@@ -37,8 +37,6 @@ Welcome to the smartblinds wiki!
 
 # Connecting RPi to Amazon Web Services
 
-The 
-
 
 # References
 
