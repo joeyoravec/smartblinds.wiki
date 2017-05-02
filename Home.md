@@ -11,7 +11,7 @@ Welcome to the smartblinds wiki!
   * Set percentage
 * The control system shall post events from AWS IoT to IFTTT after manual or automatic adjust
   * Position
-* The control logic shall be implemented in a standalone process, commanded via inter-process communication from one-or-more sources: cloud, local buttons, etc.
+* The control logic shall be implemented in a standalone process, commanded via inter-process communication from one-or-more sources: cloud, local buttons, command line app, etc.
 
 # Raspberry Pi Zero Wireless Headless Setup
 
