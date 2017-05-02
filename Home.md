@@ -35,8 +35,7 @@ Welcome to the smartblinds wiki!
    pip install --user AWSIoTPythonSDK
    ```
 
-# Connecting RPi to Amazon Web Services
-
+# Design of Control Software
 
 # References
 
