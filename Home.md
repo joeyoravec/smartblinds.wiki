@@ -35,6 +35,11 @@ Welcome to the smartblinds wiki!
    pip install --user AWSIoTPythonSDK
    ```
 
+# Connecting RPi to Amazon Web Services
+
+The 
+
+
 # References
 
 * [Amazon Web Services IoT](http://docs.aws.amazon.com/iot/latest/developerguide/iot-sdk-setup.html)
