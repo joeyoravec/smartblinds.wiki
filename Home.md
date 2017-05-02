@@ -11,6 +11,7 @@ Welcome to the smartblinds wiki!
   * Set percentage
 * The control system shall post events from AWS IoT to IFTTT after manual or automatic adjust
   * Position
+* The control logic shall be implemented in a standalone process, commanded via inter-process communication from one-or-more sources: cloud, local buttons, etc.
 
 # Raspberry Pi Zero Wireless Headless Setup
 
@@ -33,6 +34,7 @@ Welcome to the smartblinds wiki!
    sudo apt-get install python
    sudo apt-get install python-pip
    pip install --user AWSIoTPythonSDK
+   pip install --user boto3
    ```
 
 # Design of Control Software
