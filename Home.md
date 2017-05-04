@@ -32,9 +32,12 @@ Welcome to the smartblinds wiki!
    ```
    sudo apt-get install git
    sudo apt-get install python
+   sudo apt-get install python-dev
    sudo apt-get install python-pip
    pip install --user AWSIoTPythonSDK
    pip install --user boto3
+   sudo apt-get install libzmq3-dev
+   pip install --user pyzmq
    ```
 
 # Design of Control Software
