@@ -38,6 +38,7 @@ Welcome to the smartblinds wiki!
    pip install --user boto3
    sudo apt-get install libzmq3-dev
    pip install --user pyzmq
+   pip install --user tornado
    ```
 
 # Design of Control Software
