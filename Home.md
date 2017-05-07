@@ -39,6 +39,7 @@ Welcome to the smartblinds wiki!
    sudo apt-get install libzmq3-dev
    pip install --user pyzmq
    pip install --user tornado
+   pip install --user jsonrpcserver
    ```
 
 # Design of Control Software
@@ -47,3 +48,5 @@ Welcome to the smartblinds wiki!
 
 * [Amazon Web Services IoT](http://docs.aws.amazon.com/iot/latest/developerguide/iot-sdk-setup.html)
 * [IFTTT Maker Channel](https://ifttt.com/maker_webhooks)
+* [JSON-RPC Zmq](http://jsonrpcserver.readthedocs.io/en/latest/examples.html#zeromq)
+* [JSON-RPC Specification](http://www.jsonrpc.org/specification)
