@@ -50,3 +50,4 @@ Welcome to the smartblinds wiki!
 * [IFTTT Maker Channel](https://ifttt.com/maker_webhooks)
 * [JSON-RPC Zmq](http://jsonrpcserver.readthedocs.io/en/latest/examples.html#zeromq)
 * [JSON-RPC Specification](http://www.jsonrpc.org/specification)
+* [Argument Parsing](https://docs.python.org/2/library/argparse.html)
